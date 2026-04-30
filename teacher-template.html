@@ -1,0 +1,64 @@
+<!--
+  ============================================================
+  📋 Blogger /p/teacher.html পেজের জন্য টেমপ্লেট
+  ============================================================
+  ব্যবহার পদ্ধতি:
+  1) Blogger Dashboard → Pages → New Page
+  2) Title: "Teacher" (URL হবে /p/teacher.html)
+  3) উপরের ডানে "HTML view" এ ক্লিক করুন
+  4) নিচের কোডটি কপি করে সেখানে paste করুন
+  5) প্রতিটি শিক্ষকের জন্য একটি `.teacher` ব্লক রাখুন
+  6) Publish করুন
+
+  ⚠️ গুরুত্বপূর্ণ নিয়ম:
+  - প্রতিটি শিক্ষক অবশ্যই `<div class="teacher">...</div>` এর ভেতরে থাকবে
+  - প্রতিটি `.teacher` এর ভেতরে থাকবে:
+      • <img src="..."> → শিক্ষকের ছবি
+      • <h3>...</h3>     → শিক্ষকের নাম
+      • <p>...</p>       → পদবী / বিষয়
+  - extra ক্লাস বা attribute যোগ করতে পারেন, কিন্তু উপরের ৩টি element বাধ্যতামূলক
+  ============================================================
+-->
+
+<style>
+  /* Blogger পেজে শিক্ষকদের সুন্দর দেখানোর জন্য (optional) */
+  .teacher-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 16px; }
+  .teacher { text-align: center; border: 1px solid #ddd; border-radius: 8px; padding: 14px; background: #fff; }
+  .teacher img { width: 110px; height: 110px; border-radius: 50%; object-fit: cover; border: 3px solid #0d5c2e; }
+  .teacher h3 { color: #0d5c2e; font-size: 16px; margin: 8px 0 4px; }
+  .teacher p { color: #666; font-size: 14px; margin: 0; }
+</style>
+
+<div class="teacher-list">
+
+  <!-- ===== শিক্ষক ১ ===== -->
+  <div class="teacher">
+    <img src="https://example.com/teacher1.jpg" alt="মাওলানা আব্দুর রহমান" />
+    <h3>মাওলানা আব্দুর রহমান</h3>
+    <p>অধ্যক্ষ</p>
+  </div>
+
+  <!-- ===== শিক্ষক ২ ===== -->
+  <div class="teacher">
+    <img src="https://example.com/teacher2.jpg" alt="মুফতি কামাল হোসেন" />
+    <h3>মুফতি কামাল হোসেন</h3>
+    <p>উপাধ্যক্ষ</p>
+  </div>
+
+  <!-- ===== শিক্ষক ৩ ===== -->
+  <div class="teacher">
+    <img src="https://example.com/teacher3.jpg" alt="হাফেজ আবুল কালাম" />
+    <h3>হাফেজ আবুল কালাম</h3>
+    <p>সিনিয়র শিক্ষক — কুরআন বিভাগ</p>
+  </div>
+
+  <!-- ===== শিক্ষক ৪ ===== -->
+  <div class="teacher">
+    <img src="https://example.com/teacher4.jpg" alt="মাওলানা ইউসুফ আলী" />
+    <h3>মাওলানা ইউসুফ আলী</h3>
+    <p>আরবি শিক্ষক</p>
+  </div>
+
+  <!-- 👉 আরও শিক্ষক যোগ করতে উপরের যে কোনো ব্লক কপি-পেস্ট করুন এবং তথ্য বদলান -->
+
+</div>
