@@ -3,7 +3,7 @@
    ============================================================
    👇 এখানে আপনার Blogger blog-এর URL বসান (শেষে / ছাড়া)
    ============================================================ */
-const BLOG_URL = "https://yourblog.blogspot.com";
+const BLOG_URL = "https://madrasahtheme.blogspot.com";
 
 // Blogger feed labels (আপনার blog-এ এই label-গুলো ব্যবহার করতে হবে)
 const LABEL_NOTICE  = "notice";
